@@ -1,0 +1,54 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Frontend specific env files
+chatbot-ui/.env
+chatbot-ui/.env.local
+chatbot-ui/.env.production
+
+# Build output
+dist/
+build/
+.next/
+out/
+
+# Coverage reports
+coverage/
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+.next/
+.parcel-cache/
+.vscode/
+.idea/
+*.iml
+
+# OS generated files
+.DS_Store
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Package lock files (optional, if using different managers across FE/BE)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
