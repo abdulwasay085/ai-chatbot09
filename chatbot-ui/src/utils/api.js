@@ -38,15 +38,16 @@ class ApiClient {
           messages: [
             {
               role: 'system',
-              content: 'You are a helpful AI assistant. Provide clear, concise, and helpful responses.'
+              content: 'You are a helpful AI assistant. Provide detailed, comprehensive, and well-structured responses. When explaining concepts, include examples and step-by-step reasoning where appropriate. Be thorough and informative.'
             },
             {
               role: 'user',
               content: message
             }
           ],
-          max_tokens: 1024,
-          temperature: 0.7,
+          max_tokens: 2048,
+          temperature: 0.3,
+          top_p: 0.9,
         }),
       });
 
